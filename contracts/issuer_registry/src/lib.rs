@@ -180,8 +180,6 @@ pub enum DataKey {
     /// Pending root-admin candidate set by `propose_admin` and consumed by
     /// `accept_admin` (#342).
     PendingAdmin,
-    /// Pending two-person-approved credential trust update (#901).
-    PendingTrustUpdate,
     /// RBAC: role name (Symbol) â†’ current holder (Address).
     Roles,
     Issuer(Address),
@@ -201,6 +199,8 @@ pub enum DataKey {
     /// Total number of registered issuers; kept in sync with IssuerList so
     /// callers can size pagination requests without loading the whole list.
     IssuerCount,
+    /// Pending two-person-approved credential trust update (#901).
+    PendingTrustUpdate,
 }
 
 #[contracterror]
